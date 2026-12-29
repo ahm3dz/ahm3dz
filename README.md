@@ -33,4 +33,4 @@ I'm Ahmed, an independent developer from Saudi Arabia. I build DOT, a family of 
 
 ## Contact
 
-[![Website](https://img.shields.io/badge/7md.app-2DD4BF?style=for-the-badge)](https://7md.app) [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/ppyBzJuPfM) ![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)
+[![Website](https://img.shields.io/badge/7md.app-2DD4BF?style=for-the-badge)](https://7md.app) [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/ppyBzJuPfM) [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/9h_14)
