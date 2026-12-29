@@ -8,7 +8,7 @@
 
 <p dir="rtl">أحوّل الأفكار إلى منتجات، مو مجرد كتابة كود.</p>
 
-<a href="https://github.com/ahm3dz/ahm3dz/blob/main/README.md"><img alt="English" height="28" src="https://img.shields.io/badge/English-3A3A3C?style=flat-square"></a> <a href="https://github.com/ahm3dz/ahm3dz/blob/main/README.ar.md"><img alt="العربية" height="28" src="https://img.shields.io/badge/العربية-2DD4BF?style=flat-square"></a>
+[**English**](https://github.com/ahm3dz/ahm3dz/blob/main/README.md) | **العربية**
 
 </div>
 
