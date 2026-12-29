@@ -8,7 +8,7 @@
 
 Building ideas into products, not just writing code.
 
-<a href="https://github.com/ahm3dz/ahm3dz/blob/main/README.md"><img alt="English" height="28" src="https://img.shields.io/badge/English-2DD4BF?style=flat-square"></a> <a href="https://github.com/ahm3dz/ahm3dz/blob/main/README.ar.md"><img alt="العربية" height="28" src="https://img.shields.io/badge/العربية-3A3A3C?style=flat-square"></a>
+**English** | [**العربية**](https://github.com/ahm3dz/ahm3dz/blob/main/README.ar.md)
 
 </div>
 
