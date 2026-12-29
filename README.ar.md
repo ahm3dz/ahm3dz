@@ -29,8 +29,12 @@
 | **DOT Bot** | بوت ديسكورد مع لوحة تحكم ويب: إدارة ومستويات وموسيقى واقتصاد وألعاب وتذاكر | Python و FastAPI | [افتح](https://7md.app/bot) |
 | **DOTRoute** | يوجّه صوت كل برنامج للجهاز اللي تختاره | Windows | قريبًا |
 
-## تواصل معي
 
-[الموقع](https://7md.app) · [Discord](https://discord.gg/ppyBzJuPfM) · [X](https://x.com/9h_14)
 
-</div>
+## Tech I use
+
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square) ![.NET](https://img.shields.io/badge/.NET_10-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![WPF](https://img.shields.io/badge/WPF-0078D4?style=flat-square) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Cloudflare](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+
+## Contact
+
+[![Website](https://img.shields.io/badge/7md.app-2DD4BF?style=for-the-badge)](https://7md.app) [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/ppyBzJuPfM) [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/9h_14)
