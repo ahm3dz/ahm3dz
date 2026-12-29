@@ -29,8 +29,6 @@
 | **DOT Bot** | بوت ديسكورد مع لوحة تحكم ويب: إدارة ومستويات وموسيقى واقتصاد وألعاب وتذاكر | Python و FastAPI | [افتح](https://7md.app/bot) |
 | **DOTRoute** | يوجّه صوت كل برنامج للجهاز اللي تختاره | Windows | قريبًا |
 
-برنامج DOT APP مبني على المشروع مفتوح المصدر [TweakHub](https://github.com/PrimeBuild-pc/TweakHub) من Prime Build (رخصة GPL-3.0).
-
 ## تواصل معي
 
 [الموقع](https://7md.app) · [Discord](https://discord.gg/ppyBzJuPfM) · [X](https://x.com/9h_14)
